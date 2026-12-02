@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document — Ajaia Docs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar editor-topbar">
+    <a href="index.html" title="Back to documents">← Docs</a>
+    <input class="doc-title-input" id="doc-title" type="text" value="Untitled document" aria-label="Document title">
+    <span class="badge" id="role-badge">owner</span>
+    <span class="save-state" id="save-state"></span>
+    <span class="spacer"></span>
+    <label id="import-wrap" style="display:inline-block">
+      <span class="hint" style="margin-right:6px">Import into document (.txt, .md):</span>
+      <input type="file" id="import-file" accept=".txt,.md,.markdown">
+    </label>
+    <button id="share-btn" class="primary" type="button" style="display:none">Share</button>
+    <span class="who" id="who"></span>
+    <button id="logout-btn" type="button">Log out</button>
+  </header>
+
+  <div class="toolbar" id="toolbar">
+    <button type="button" data-cmd="bold" title="Bold"><b>B</b></button>
+    <button type="button" data-cmd="italic" title="Italic"><i>I</i></button>
+    <button type="button" data-cmd="underline" title="Underline"><u>U</u></button>
+    <span class="sep"></span>
+    <span class="tlabel">Style:</span>
+    <button type="button" data-block="P">Normal text</button>
+    <button type="button" data-block="H1">H1</button>
+    <button type="button" data-block="H2">H2</button>
+    <button type="button" data-block="H3">H3</button>
+    <span class="sep"></span>
+    <button type="button" data-cmd="insertUnorderedList" title="Bullet list">• List</button>
+    <button type="button" data-cmd="insertOrderedList" title="Numbered list">1. List</button>
+  </div>
+
+  <div id="error" class="error" style="margin:12px 20px 0"></div>
+
+  <main class="page-wrap">
+    <div class="page" id="page" contenteditable="true" spellcheck="true"></div>
+  </main>
+
+  <div class="modal-backdrop" id="share-modal">
+    <div class="modal">
+      <h3>Share this document</h3>
+      <div id="share-error" class="error"></div>
+      <form class="share-form" id="share-form">
+        <input type="email" id="share-email" required placeholder="person@example.com">
+        <select id="share-role">
+          <option value="editor">Editor</option>
+          <option value="viewer">Viewer</option>
+        </select>
+        <button class="primary" type="submit">Share</button>
+      </form>
+      <p class="hint">Editors can change content. Viewers can only read. Only you, the owner, can rename, delete or share.</p>
+      <div class="share-list" id="share-list"></div>
+      <div class="close-row">
+        <button type="button" id="share-close">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="editor.js"></script>
+</body>
+</html>

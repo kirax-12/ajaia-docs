@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My documents — Ajaia Docs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="logo">Ajaia Docs</span>
+    <span class="spacer"></span>
+    <span class="who" id="who"></span>
+    <button id="logout-btn" type="button">Log out</button>
+  </header>
+
+  <main class="dash">
+    <div id="error" class="error"></div>
+
+    <div class="actions">
+      <button class="primary" id="new-doc-btn" type="button">+ New document</button>
+      <label style="display:inline-block">
+        <span class="hint" style="display:block;margin-bottom:4px">Import a file as a new document — supported types: .txt, .md</span>
+        <input type="file" id="import-file" accept=".txt,.md,.markdown">
+      </label>
+    </div>
+
+    <h2>My documents</h2>
+    <div class="doc-list" id="mine-list"></div>
+
+    <h2>Shared with me</h2>
+    <div class="doc-list" id="shared-list"></div>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

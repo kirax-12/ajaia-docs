@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in — Ajaia Docs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <div class="logo">AJAIA DOCS</div>
+      <h1>Welcome</h1>
+      <p class="hint">Sign in to create, edit and share documents.</p>
+
+      <div class="tabs">
+        <button id="tab-login" class="active" type="button">Sign in</button>
+        <button id="tab-register" type="button">Register</button>
+      </div>
+
+      <div id="error" class="error"></div>
+
+      <form id="login-form">
+        <label>Email
+          <input type="email" id="login-email" required autocomplete="email" placeholder="you@example.com">
+        </label>
+        <label>Password
+          <input type="password" id="login-password" required autocomplete="current-password" placeholder="Your password">
+        </label>
+        <button class="primary" type="submit">Sign in</button>
+      </form>
+
+      <form id="register-form" style="display:none">
+        <label>Full name
+          <input type="text" id="register-name" required autocomplete="name" placeholder="Your name">
+        </label>
+        <label>Email
+          <input type="email" id="register-email" required autocomplete="email" placeholder="you@example.com">
+        </label>
+        <label>Password (at least 8 characters)
+          <input type="password" id="register-password" required autocomplete="new-password" placeholder="Choose a password">
+        </label>
+        <button class="primary" type="submit">Create account</button>
+      </form>
+
+      <h3 style="margin:22px 0 4px;font-size:14px">Demo accounts</h3>
+      <table class="demo-table">
+        <tr><th>Email</th><th>Password</th><th>Persona</th></tr>
+        <tr><td>demo@ajaia.test</td><td>demo1234</td><td>Demo User (owner)</td></tr>
+        <tr><td>rani@ajaia.test</td><td>rani1234</td><td>Rani</td></tr>
+        <tr><td>bimo@ajaia.test</td><td>bimo1234</td><td>Bimo</td></tr>
+      </table>
+    </div>
+  </div>
+  <script src="login.js"></script>
+</body>
+</html>
