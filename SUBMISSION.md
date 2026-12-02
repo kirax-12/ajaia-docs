@@ -1,6 +1,6 @@
 # Submission — Ajaia Docs
 
-**LIVE_URL: TBD**
+**Live product URL: https://ajaia-docs-mu-five.vercel.app** (Vercel, root directory `app2/`, database: Turso — see `app2/DEPLOY-NOTES.md`)
 
 A full-stack collaborative document editor (a slice of Google Docs):
 accounts, rich-text editing with autosave, file import, and role-based
